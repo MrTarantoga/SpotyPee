@@ -8,6 +8,9 @@ RUN apt-get update && \
     apt-get -y clean && \
     apt-get autoremove
 
+RUN echo "en_US.UTF-8 UTF-8" >> /etc/locale.gen && \
+    locale-gen
+
 RUN useradd -m yocto && \
     usermod -a -G ubuntu,users,sudo yocto && \
     echo 'yocto ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers && \
