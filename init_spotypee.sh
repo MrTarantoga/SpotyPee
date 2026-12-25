@@ -1,7 +1,7 @@
 #!/bin/bash
 RESULT_FOLDER="spotypee_build"
-YOCTO_VERSION="wrynose"
-BITBAKE_VERSION="2.18"
+YOCTO_VERSION="blacksail"
+BITBAKE_VERSION="2.20"
 GIT_BITBAKE="https://git.openembedded.org/bitbake"
 GIT_OPENEMBEDDED_CORE="https://git.openembedded.org/openembedded-core"
 GIT_OPENEMBEDDED="https://git.openembedded.org/meta-openembedded"

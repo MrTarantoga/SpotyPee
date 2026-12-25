@@ -1,6 +1,6 @@
 services:
   yocto_build:
-    image: knallwinkel/spotypee:wrynose
+    image: knallwinkel/spotypee:blacksail
     user: yocto
     working_dir: /home/yocto
     volumes:
