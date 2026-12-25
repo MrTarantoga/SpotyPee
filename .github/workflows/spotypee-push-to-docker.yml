@@ -40,6 +40,4 @@ jobs:
         context: .
         file: Dockerfile.SpotyPee
         push: true
-        build-args: |
-          SPOTYPEE_LABEL=blacksail
         tags: knallwinkel/spotypee:blacksail
