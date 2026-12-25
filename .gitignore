@@ -1,3 +1,5 @@
 spotypee_build
 yocto
 *.rootfs*
+opencode.json
+opencode.jsonc
